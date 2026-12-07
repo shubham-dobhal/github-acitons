@@ -1,0 +1,16 @@
+name: second workflow
+on: 
+  push:
+  workflow_dispatch:
+jobs:
+ second-job:
+   runs-on: ubuntu
+   steps:
+    - name: second workflow
+      run: echo "run second workflow"
+  
+ bye_second_job:
+  runs-on: ubuntu
+  steps:
+   - name: bye second job
+     run: echo " bye bye second one"
