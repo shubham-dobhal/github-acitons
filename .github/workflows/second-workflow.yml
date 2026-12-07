@@ -8,9 +8,8 @@ jobs:
    steps:
     - name: second workflow
       run: echo "run second workflow"
-  
  bye_second_job:
-  runs-on: ubuntu
-  steps:
+   runs-on: ubuntu
+   steps:
    - name: bye second job
      run: echo " bye bye second one"
