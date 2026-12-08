@@ -4,12 +4,12 @@ on:
   workflow_dispatch:
 jobs:
  second-job:
-   runs-on: ubuntu
+   runs-on: ubuntu-latest
    steps:
     - name: second workflow
       run: echo "run second workflow"
  bye_second_job:
-   runs-on: ubuntu
+   runs-on: ubuntu-latest
    steps:
    - name: bye second job
      run: echo " bye bye second one"
