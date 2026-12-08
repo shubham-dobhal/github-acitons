@@ -25,5 +25,5 @@ jobs:
       - name: validate html code
         run: npx --yes html-validate index.html
 
-      - name: vlaide js code
+      - name: validate js code
         run: node --check script.js
