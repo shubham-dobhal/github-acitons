@@ -17,12 +17,13 @@ jobs:
 
   validate-code:
      runs-on: ubuntu-latest
+     need: [validate-file]
      steps:
       - name: set up code
         uses: actions/checkout@v4
 
       - name: validate html code
-        run: node --check index.html
+        run: npx --yes html-validate index.html
 
       - name: vlaide js code
         run: node --check script.js
